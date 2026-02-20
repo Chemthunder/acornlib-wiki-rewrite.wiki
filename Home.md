@@ -9,46 +9,46 @@ This wiki details the `1.21.1` version of AcornLib exclusively. If any features 
 ## Modding Utilities
 ### [Item Utilities](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#item-utilities)
 - [KillEffectItem & KillEffectNoDieItem](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#kill-effect-items)
-- AdvBurningItem
-- AdvancedBlockingItem
-- CritEffectItem
-- ItemWithSkins
-- CustomHitParticleItem
-- CustomHitSoundItem
-- ModelVaryingItem
-- CustomGlintItem
-- CustomArmPoseItem
-- CustomKillSourceItem
-- Shieldbreaker
-- SprintUsableItem
-- SupporterFeaturesItem
+- [AdvBurningItem](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#advancedburningitem)
+- [AdvancedBlockingItem](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#advancedblockingitem)
+- [CritEffectItem](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#criteffectitem)
+- [ItemWithSkins](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#itemwithskins)
+- [CustomHitParticleItem](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#customhitparticleitem)
+- [CustomHitSoundItem](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#customhitsounditem)
+- [ModelVaryingItem](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#modelvaryingitem)
+- [CustomGlintItem](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#customglintitem)
+- [CustomArmPoseItem](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#customarmposeitem)
+- [CustomKillSourceItem](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#customkillsourceitem)
+- [Shieldbreaker](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#shieldbreaker)
+- [SprintUsableItem](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#sprintusableitem)
+- [SupporterFeaturesItem](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#supporterfeaturesitem)
+
+### [Effect Utilities](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#effects)
+- [UnclearableEffect](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#unclearableeffect)
 
 ### [Events](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#events)
-- CustomRiptideEvent
-- CanEntityHealEvent
+- [CustomRiptideEvent](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#customriptideevent)
+- [CanEntityHealEvent](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#canentityhealevent)
 - [CanConsumeItemEvent](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#canconsumeitemevent)
-- RenderOverlayEvent
-- RenderSkinLayerEvent
+- [RenderOverlayEvent](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#renderoverlayevent)
+- [RenderSkinLayerEvent](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#renderskinlayerevent)
 
 ### [Registrants](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#registrants)
 [What is a Registrant?](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#what-is-a-registrant)
-- ItemRegistrant
-- EntityTypeRegistrant
-- FluidRegistrant
-- BlockRegistrant
-- BlockEntityTypeRegistrant
-- ParticleTypeRegistrant
-- PotionRegistrant
-- ScreenHandlerTypeRegistrant
-- SoundEventRegistrant
-- StatusEffectRegistrant
+- [ItemRegistrant](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#item)
+- [EntityTypeRegistrant](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#entitytype)
+- [FluidRegistrant](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#fluid)
+- [BlockRegistrant](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#block)
+- [BlockEntityTypeRegistrant](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#blockentitytype)
+- [ParticleTypeRegistrant](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#particletype)
+- [PotionRegistrant](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#potion)
+- [ScreenHandlerTypeRegistrant](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#screenhandlertype)
+- [SoundEventRegistrant](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#soundevent)
+- [StatusEffectRegistrant](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#statuseffect)
 
 ### [AcornData](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#acorndata)
 [What is AcornData?](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#what-is-acorndata)
-- How to use AcornData
-
-### Effect
-- UnclearableEffect
+- [How to use AcornData!](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#how-to-use-acorndata)
 
 ### Utility Classes
 - ItemUtils
