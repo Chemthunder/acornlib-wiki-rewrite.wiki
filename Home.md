@@ -6,7 +6,7 @@ I, Chemthunder, have no affiliation with AcornLib or AcoYT, and am simply rewrit
 This wiki details the `1.21.1` version of AcornLib exclusively. If any features mentioned in this wiki do not function in other versions, that is why.
 
 # Features
-## Modding Utilities
+## [Modding Utilities](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities)
 ### [Item Utilities](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#item-utilities)
 - [KillEffectItem & KillEffectNoDieItem](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#kill-effect-items)
 - [AdvBurningItem](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#advancedburningitem)
@@ -58,16 +58,18 @@ This wiki details the `1.21.1` version of AcornLib exclusively. If any features 
 - PortingUtils
 - NetworkingUtils
 
-## Datapack Features / Item Components
-- Undroppable
-- TwoHanded
-- Hit Particle
-- Hit Sound
-- Item Skin
-- Secondary & Tertiary Models
-- Follows Camera
-- Show Hand
-- AcornItemSettings
+## [Datapack Utilities](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Datapack-Utilities)
+### [Item Components](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Datapack-Utilities#item-components)
+- [Undroppable](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Datapack-Utilities#undroppable)
+- [TwoHanded](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Datapack-Utilities#twohanded)
+- [Hit Particle](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Datapack-Utilities#hit-particle)
+- [Hit Sound](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Datapack-Utilities#hit-sound)
+- [Item Skin](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Datapack-Utilities#item-skin)
+- [Secondary & Tertiary Models](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Datapack-Utilities#secondary--tertiary-models)
+- [Follows Camera](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Datapack-Utilities#follows-camera)
+- [Show Hand](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Datapack-Utilities#show-hand)
+
+And [AcornItemSettings!](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Datapack-Utilities#acornitemsettings)
 
 ## Other
 ### Commands
