@@ -72,11 +72,11 @@ This wiki details the `1.21.1` version of AcornLib exclusively. If any features 
 And [AcornItemSettings!](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Datapack-Utilities#acornitemsettings)
 
 ## Other
-### Commands
-- Velocity Command
-- Perspective Command
-- AcornLib Development Command
-- Hud Data Command
+### [Commands](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Commands)
+- [Velocity Command](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Commands#velocity)
+- [Perspective Command](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Commands#perspective)
+- [Hud Data Command](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Commands#hud-data)
+- [AcornLib Development Command](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Commands#dev-only-acornlib)
 
 ### ModMenu Features
 - Ability to give your ModMenu entry a custom name color.
