@@ -7,8 +7,8 @@ This wiki details the `1.21.1` version of AcornLib exclusively. If any features 
 
 # Features
 ## Modding Utilities
-### Item Utilities
-- KillEffectItem & KillEffectNoDieItem
+### [Item Utilities](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#item-utilities)
+- [KillEffectItem & KillEffectNoDieItem](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#kill-effect-items)
 - AdvBurningItem
 - AdvancedBlockingItem
 - CritEffectItem
@@ -23,15 +23,15 @@ This wiki details the `1.21.1` version of AcornLib exclusively. If any features 
 - SprintUsableItem
 - SupporterFeaturesItem
 
-### Events
+### [Events](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#events)
 - CustomRiptideEvent
 - CanEntityHealEvent
-- CanConsumeItemEvent
+- [CanConsumeItemEvent](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#canconsumeitemevent)
 - RenderOverlayEvent
 - RenderSkinLayerEvent
 
-### Registrants
-What is a Registrant?
+### [Registrants](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#registrants)
+[What is a Registrant?](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#what-is-a-registrant)
 - ItemRegistrant
 - EntityTypeRegistrant
 - FluidRegistrant
@@ -43,8 +43,8 @@ What is a Registrant?
 - SoundEventRegistrant
 - StatusEffectRegistrant
 
-### AcornData
-What is AcornData?
+### [AcornData](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#acorndata)
+[What is AcornData?](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#what-is-acorndata)
 - How to use AcornData
 
 ### Effect
