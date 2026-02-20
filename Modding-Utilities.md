@@ -4,6 +4,14 @@ A modding library, adds modding utilities, I could've never guessed-
 ### Kill Effect Items!
 // fill
 
+### AdvancedBurningItem
+
+### AdvancedBlockingItem
+
+### CritEffectItem
+
+### ItemWithSkins
+// idk if this still works lmfoa
 
 ### CustomHitParticleItem
 
@@ -11,38 +19,30 @@ A modding library, adds modding utilities, I could've never guessed-
 
 ### ModelVaryingItem
 
-### ItemWithSkins
-// idk if this still works lmfoa
-
-### SupporterFeaturesItem
-
-### AdvancedBlockingItem
-
-### CritEffectItem
+### CustomGlintItem
 
 ### CustomArmPoseItem
 
-### CustomGlintItem
+### CustomKillSourceItem
 
 ### Shieldbreaker
 
 ### SprintUsableItem
 
-### CustomKillSourceItem
+### SupporterFeaturesItem
 
 # Effects
 ### UnclearableEffect
 By implementing `UnclearableEffect` into your `StatusEffect` class, that effect will not be cleared if the player drinks milk or has `/effect clear` run on them.
 
 # Events
-### CanConsumeItemEvent
-// fill
-
-### RenderOverlayEvent
+### CustomRiptideEvent
 
 ### CanEntityHealEvent
 
-### CustomRiptideEvent
+### CanConsumeItemEvent
+
+### RenderOverlayEvent
 
 ### RenderSkinLayerEvent
 
@@ -62,11 +62,11 @@ AcornLib's Registrant system introduces a much easier way for mod developers to 
 
 ### ParticleType
 
-### SoundEvent
-
 ### Potion
 
 ### ScreenHandlerType
+
+### SoundEvent
 
 ### StatusEffect
 
