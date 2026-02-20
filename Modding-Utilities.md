@@ -4,11 +4,10 @@ A modding library, adds modding utilities, I could've never guessed-
 ### Kill Effect Items!
 // fill
 
+
 ### CustomHitParticleItem
 
 ### CustomHitSoundItem
-
-### AdvancedBurningItem
 
 ### ModelVaryingItem
 
