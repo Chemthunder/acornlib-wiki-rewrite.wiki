@@ -3,6 +3,12 @@ A modding library, adds modding utilities, I could've never guessed-
 # Item Utilities // reorganize later
 ### Kill Effect Items!
 Will provide a `void` method which will have code run upon killing an entity.
+```java
+    public void killEntity(World world, ItemStack stack, LivingEntity user, LivingEntity victim) {
+      user.addVelocity(0, 0.5f, 0);
+      user.velocityModified = true;
+    }
+```
 
 ### AdvancedBurningItem
 
@@ -30,9 +36,14 @@ Spawns a particle upon hit, useful for custom attack sweep colors.
 
 ### CustomHitSoundItem
 Plays a sound upon hit.
+```java
+public void playHitSound(PlayerEntity player, Entity target) {
+        player.playSound(SoundEvents.ENTITY_ALLAY_HURT, 1.0F, (float) (1.0F + player.getRandom().nextGaussian() / 10f) * player.getAttackCooldownProgress(0.5F));
+    }
+```
 
 ### ModelVaryingItem
-Provides a `getModel` method and `modelsToLoad` list. Allows you to change what model the item loads with code. Replaces the 1.21.4+ 
+Provides a `getModel` method and `modelsToLoad` list. Allows you to change what model the item loads with code.
 
 ### CustomGlintItem
 
@@ -40,6 +51,11 @@ Provides a `getModel` method and `modelsToLoad` list. Allows you to change what 
 
 ### CustomKillSourceItem
 Allows you to change the damage source applied by the item, essentially custom death messages.
+```java
+    public DamageSource getKillSource(LivingEntity livingEntity) {
+        return TestDamageSources.test(livingEntity);
+    }
+```
 
 ### Shieldbreaker
 Allows this item to disable a shield for a given amount of time.
@@ -77,6 +93,18 @@ public interface TestItems {
     Item TEST = ITEMS.register("test", Item::new, new Item.Settings());
    // the registered item. Registrants don't require an initialization method, so this will register an item automatically with the settings given!
 }
+```
+
+Along with this, most Registrants come with a `.registerLang` method, which will automatically format and add all items to your Language Provider in data generation.
+
+```java
+   public void generateTranslations(RegistryWrapper.WrapperLookup wrapperLookup, TranslationBuilder translationBuilder) {
+      TestItems.ITEMS.registerLang(wrapperLookup, translationBuilder);
+   }
+```
+And finally, all objects in your registry are automatically added to the `toRegister` list, allowing for easy use of all objects in your registry.
+```java
+   TestItems.ITEMS.toRegister
 ```
 
 # AcornData
