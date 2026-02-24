@@ -15,7 +15,18 @@ Will provide a `void` method in which you can have code run every time a player 
 // idk if this still works lmfoa
 
 ### CustomHitParticleItem
-Spawns a particle upon hit, useful for custom attack sweep colors. (insert example)
+Spawns a particle upon hit, useful for custom attack sweep colors.
+```java
+   public static final SweepParticleEffect[] EFFECTS = new SweepParticleEffect[]{
+            new SweepParticleEffect(0x2b1f2e, 0x161018),
+            new SweepParticleEffect(0x16111a, 0x0f0c12)
+   };
+
+   public void spawnHitParticles(PlayerEntity player, Entity entity) {
+        ParticleUtils.spawnSweepParticles(EFFECTS[player.getRandom().nextInt(EFFECTS.length)], player);
+   }
+// spawns particles from a list, called EFFECTS in this example.
+```
 
 ### CustomHitSoundItem
 Plays a sound upon hit.
@@ -36,6 +47,7 @@ Allows this item to disable a shield for a given amount of time.
 ### SprintUsableItem
 
 ### SupporterFeaturesItem
+Allows for the item to have special properties for those who are recognized by AcornLib as supporters
 
 # Effects
 ### UnclearableEffect
