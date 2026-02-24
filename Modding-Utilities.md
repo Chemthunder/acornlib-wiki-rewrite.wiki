@@ -2,7 +2,7 @@ A modding library, adds modding utilities, I could've never guessed-
 
 # Item Utilities // reorganize later
 ### Kill Effect Items!
-// fill
+Will provide a `void` method which will have code run upon killing an entity.
 
 ### AdvancedBurningItem
 
@@ -56,25 +56,16 @@ By implementing `UnclearableEffect` into your `StatusEffect` class, that effect 
 ## What is a Registrant?
 AcornLib's Registrant system introduces a much easier way for mod developers to register things such as items, entities, particles, and more!
 
-### Item
+Registrants all work similarly, if not the same. Let's use the `ItemRegistrant` as an example.
+```java
+public interface TestItems {
+    ItemRegistant ITEMS = new ItemRegistrant(TestMod.MOD_ID);
+// the Item Registrant, given the mod Id.
 
-### EntityType
-
-### Fluid
-
-### Block
-
-### BlockEntityType
-
-### ParticleType
-
-### Potion
-
-### ScreenHandlerType
-
-### SoundEvent
-
-### StatusEffect
+    Item TEST = ITEMS.register("test", Item::new, new Item.Settings());
+   // the registered item. Registrants don't require an initialization method, so this will register an item automatically with the settings given!
+}
+```
 
 # AcornData
 ## What is AcornData?
