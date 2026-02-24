@@ -35,16 +35,16 @@ This wiki details the `1.21.1` version of AcornLib exclusively. If any features 
 
 ### [Registrants](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#registrants)
 [What is a Registrant?](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#what-is-a-registrant)
-- [ItemRegistrant](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#item)
-- [EntityTypeRegistrant](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#entitytype)
-- [FluidRegistrant](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#fluid)
-- [BlockRegistrant](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#block)
-- [BlockEntityTypeRegistrant](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#blockentitytype)
-- [ParticleTypeRegistrant](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#particletype)
-- [PotionRegistrant](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#potion)
-- [ScreenHandlerTypeRegistrant](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#screenhandlertype)
-- [SoundEventRegistrant](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#soundevent)
-- [StatusEffectRegistrant](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#statuseffect)
+- ItemRegistrant
+- EntityTypeRegistrant
+- FluidRegistrant
+- BlockRegistrant
+- BlockEntityTypeRegistrant
+- ParticleTypeRegistrant
+- PotionRegistrant
+- ScreenHandlerTypeRegistrant
+- SoundEventRegistrant
+- StatusEffectRegistrant
 
 ### [AcornData](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#acorndata)
 [What is AcornData?](https://github.com/Chemthunder/acornlib-wiki-rewrite/wiki/Modding-Utilities#what-is-acorndata)
