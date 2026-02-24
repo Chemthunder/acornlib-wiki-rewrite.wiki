@@ -9,23 +9,29 @@ A modding library, adds modding utilities, I could've never guessed-
 ### AdvancedBlockingItem
 
 ### CritEffectItem
+Will provide a `void` method in which you can have code run every time a player performs a critical-hit with this item.
 
 ### ItemWithSkins
 // idk if this still works lmfoa
 
 ### CustomHitParticleItem
+Spawns a particle upon hit, useful for custom attack sweep colors. (insert example)
 
 ### CustomHitSoundItem
+Plays a sound upon hit.
 
 ### ModelVaryingItem
+Provides a `getModel` method and `modelsToLoad` list. Allows you to change what model the item loads with code. Replaces the 1.21.4+ 
 
 ### CustomGlintItem
 
 ### CustomArmPoseItem
 
 ### CustomKillSourceItem
+Allows you to change the damage source applied by the item, essentially custom death messages.
 
 ### Shieldbreaker
+Allows this item to disable a shield for a given amount of time.
 
 ### SprintUsableItem
 
