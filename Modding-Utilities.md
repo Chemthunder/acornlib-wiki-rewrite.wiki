@@ -116,10 +116,29 @@ AcornData is AcornLib's system to keep track of, disable, and enable all element
 
 # Utility Classes
 ### ItemUtils
+#### modifyItemNameColor(s)
+Must be located in an initializer (or initialized method). Will change an item's name color to the specified value.
+
+#### hasEnchantment
+Checks if the item given has an enchantment specified, and returns a boolean.
+
+#### enchantStack
+Enchants a stack with the given enchantment.
 
 ### MiscUtils
+#### getOrCreateKey (Cardinal Components API Util)
+Creates a component key with the specified values.
 
-### GatheringUtils
+#### random
+Gets a random between a min and max.
+
+#### isLookingDown
+Returns whether or not the targeted entity is looking at the ground.
+
+#### isDev
+Allows code to be run if the current instance of Fabric is a development environment.
+
+### GatheringUtils 
 
 ### ParticleUtils
 
