@@ -11,8 +11,15 @@ Will provide a `void` method which will have code run upon killing an entity.
 ```
 
 ### AdvancedBurningItem
+Provides an `int` method, which will set the amount of time it takes for an item to burn.
+```java
+    public int getBurnTime(ItemStack stack, LivingEntity attacker, LivingEntity victim) {
+        return 5; // 5 ticks to burn.
+    }
+```
 
 ### AdvancedBlockingItem
+Allows the item to, while being used, block attacks as if it were a shield, and allows you to customize what sound is played upon blocking, along with running any code you may want upon blocking a hit.
 
 ### CritEffectItem
 Will provide a `void` method in which you can have code run every time a player performs a critical-hit with this item.
@@ -48,6 +55,18 @@ Provides a `getModel` method and `modelsToLoad` list. Allows you to change what 
 ### CustomGlintItem
 
 ### CustomArmPoseItem
+Provides two methods, which forces the item to be held in a given custom `IArmPose` provided, one in the main hand and the other in the offhand.
+```java
+    @Environment(EnvType.CLIENT)
+    public IArmPose getMainHandPose(LivingEntity holder, ItemStack stack) {
+        return AcornArmPoses.TEST;
+    }
+
+    @Environment(EnvType.CLIENT)
+    public IArmPose getOffHandPose(LivingEntity holder, ItemStack stack) {
+        return AcornArmPoses.TEST;
+    }
+```
 
 ### CustomKillSourceItem
 Allows you to change the damage source applied by the item, essentially custom death messages.
@@ -59,11 +78,26 @@ Allows you to change the damage source applied by the item, essentially custom d
 
 ### Shieldbreaker
 Allows this item to disable a shield for a given amount of time.
-
+```java
+    public int shieldCooldown(ItemStack stack) {
+        return 53;
+    }
+```
 ### SprintUsableItem
+Allows the player to sprint whilst using the item, instead of being slowed down.
 
 ### SupporterFeaturesItem
-Allows for the item to have special properties for those who are recognized by AcornLib as supporters
+Allows for the item to have special properties for those who are recognized by AcornLib as supporters.
+
+```java
+    public TypedActionResult<ItemStack> use(World world, PlayerEntity user, Hand hand) {
+        if (this.isSupporter(user)) {
+            user.setCurrentHand(hand);
+            user.setVelocity(user.getRotationVector().x * 1.4, user.getRotationVector().y * 1.6, user.getRotationVector().z * 1.4);
+        }
+        return super.use(world, user, hand);
+    }
+```
 
 # Effects
 ### UnclearableEffect
