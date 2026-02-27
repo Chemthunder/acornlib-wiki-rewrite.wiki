@@ -1,5 +1,7 @@
 A fun little feature of AcornLib is that many of its features can be used in datapacks in the form of commands!
 
+Commands taken from the official current AcornLib wiki, written by AcoYT!
+
 # Item Components
 ## AcornItemSettings
 AcornItemSettings is AcornLib's way of more easily adding these item components to modded items.
